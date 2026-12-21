@@ -40,4 +40,4 @@ De scopes voor [notificeren](https://istandaarden.github.io/Afsprakenstelsel-iWl
 Alle versies staan bij de [releases](https://github.com/iStandaarden/iWlz-levering/releases). De documentatie die vroeger in deze repository stond, is terug te vinden in de releases van vóór de verhuizing.
 
 ## Bijdragen
-De sandbox wordt onderhouden door iStandaarden. Vragen, fouten en voorstellen kun je melden via de [issues](https://github.com/iStandaarden/iWlz_RequestForChange/issues/new/choose)
+De repostitory wordt onderhouden door iStandaarden. Vragen, fouten en voorstellen kun je melden via de [issues](https://github.com/iStandaarden/iWlz_RequestForChange/issues/new/choose)
