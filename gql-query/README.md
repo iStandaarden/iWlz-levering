@@ -1,6 +1,8 @@
-# GraphQL-query templates Leveringsregister
-Hier staan de query templates die een raadpleger kan gebruiken voor het raadplegen van gegevens in het Leveringsregister. De templates dienen als voorbeeld hoe de query opgebouwd moet worden. De structuur en bepaalde verplichte parameters zijn nodig om te voldoen aan de autorisatie-policies. Doet een raadpleger dat niet dan kan de vraag niet afgehandeld worden. Bijvoorbeeld doordat de raadpleger benodigde input vergeet mee te geven, gegevens wil raadplegen die niet horen bij de raadpleger of omdat er meer gegevens worden geraadpleegd dan is toegestaan op dat moment. 
+# Query-templates Leveringsregister
 
-Een vraag wordt gesteld door een actor als deelnemer van het netwerk. Deze deelnemer stelt de vraag vanuit een bepaalde autorisatie. Afhankelijk van de autorisatie zijn gegevens wel of niet (direct) raadpleegbaar. 
+Met deze templates raadpleegt een deelnemer gegevens in het Leveringsregister. Ze laten zien hoe een query is opgebouwd en welke parameters verplicht zijn. Wijkt een query daarvan af, dan kan de toegangscontrole hem weigeren.
 
-ga naar [Raadplegen](/iWlz-levering/raadplegen/README.md) voor meer uitleg.
+- [Templates voor de aanbieder](aanbieder/)
+- [Templates voor het zorgkantoor](zorgkantoor/)
+
+Wanneer je welke query gebruikt, staat bij [Raadplegen](https://istandaarden.github.io/koppelvlakspecificatie-netwerkmodel/current/leveringsregister/leveringsregister-1/raadplegen/) in de koppelvlakspecificatie.
